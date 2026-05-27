@@ -1,0 +1,15 @@
+C:\Users\Ricardo Brauner\Desktop\ATEC\CET_TPSICAS0226T\UC00606 - Desenvolver programas em linguagem estruturada\Projecto Final\Projecto_Final\Projecto_Final\bin\Debug\Projecto_Final.exe.config
+C:\Users\Ricardo Brauner\Desktop\ATEC\CET_TPSICAS0226T\UC00606 - Desenvolver programas em linguagem estruturada\Projecto Final\Projecto_Final\Projecto_Final\bin\Debug\Projecto_Final.exe
+C:\Users\Ricardo Brauner\Desktop\ATEC\CET_TPSICAS0226T\UC00606 - Desenvolver programas em linguagem estruturada\Projecto Final\Projecto_Final\Projecto_Final\bin\Debug\Projecto_Final.pdb
+C:\Users\Ricardo Brauner\Desktop\ATEC\CET_TPSICAS0226T\UC00606 - Desenvolver programas em linguagem estruturada\Projecto Final\Projecto_Final\Projecto_Final\obj\Debug\Projecto_Final.csproj.AssemblyReference.cache
+C:\Users\Ricardo Brauner\Desktop\ATEC\CET_TPSICAS0226T\UC00606 - Desenvolver programas em linguagem estruturada\Projecto Final\Projecto_Final\Projecto_Final\obj\Debug\Projecto_Final.Form1.resources
+C:\Users\Ricardo Brauner\Desktop\ATEC\CET_TPSICAS0226T\UC00606 - Desenvolver programas em linguagem estruturada\Projecto Final\Projecto_Final\Projecto_Final\obj\Debug\Projecto_Final.Properties.Resources.resources
+C:\Users\Ricardo Brauner\Desktop\ATEC\CET_TPSICAS0226T\UC00606 - Desenvolver programas em linguagem estruturada\Projecto Final\Projecto_Final\Projecto_Final\obj\Debug\Projecto_Final.csproj.GenerateResource.cache
+C:\Users\Ricardo Brauner\Desktop\ATEC\CET_TPSICAS0226T\UC00606 - Desenvolver programas em linguagem estruturada\Projecto Final\Projecto_Final\Projecto_Final\obj\Debug\Projecto_Final.csproj.CoreCompileInputs.cache
+C:\Users\Ricardo Brauner\Desktop\ATEC\CET_TPSICAS0226T\UC00606 - Desenvolver programas em linguagem estruturada\Projecto Final\Projecto_Final\Projecto_Final\obj\Debug\Projecto_Final.exe
+C:\Users\Ricardo Brauner\Desktop\ATEC\CET_TPSICAS0226T\UC00606 - Desenvolver programas em linguagem estruturada\Projecto Final\Projecto_Final\Projecto_Final\obj\Debug\Projecto_Final.pdb
+C:\Users\Ricardo Brauner\Desktop\ATEC\CET_TPSICAS0226T\UC00606 - Desenvolver programas em linguagem estruturada\Projecto Final\Projecto_Final\Projecto_Final\obj\Debug\Projecto_Final.exe.config
+C:\Users\Ricardo Brauner\Desktop\ATEC\CET_TPSICAS0226T\UC00606 - Desenvolver programas em linguagem estruturada\Projecto Final\Projecto_Final\Projecto_Final\obj\Debug\Projecto_Final.FormSelecao.resources
+C:\Users\Ricardo Brauner\Desktop\ATEC\CET_TPSICAS0226T\UC00606 - Desenvolver programas em linguagem estruturada\Projecto Final\Projecto_Final\Projecto_Final\bin\Debug\perguntas.xml
+C:\Users\Ricardo Brauner\Desktop\ATEC\CET_TPSICAS0226T\UC00606 - Desenvolver programas em linguagem estruturada\Projecto Final\Projecto_Final\Projecto_Final\obj\Debug\Projecto_Final.Form3.resources
+C:\Users\Ricardo Brauner\Desktop\ATEC\CET_TPSICAS0226T\UC00606 - Desenvolver programas em linguagem estruturada\Projecto Final\Projecto_Final\Projecto_Final\obj\Debug\Projecto_Final.FormScoreboard.resources

@@ -1,0 +1,1016 @@
+﻿<perguntas>
+	<categoria name="Desporto">
+		<nivel numero="1">
+			<pergunta>
+				<id>1</id>
+				<texto>Quantos jogadores de futebol por equipa entram em campo?</texto>
+				<respostas>
+					<resposta>11</resposta>
+					<resposta>7</resposta>
+					<resposta>9</resposta>
+					<resposta>5</resposta>
+				</respostas>
+				<respostaCorretaIndex>0</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>2</id>
+				<texto>Qual a duracao oficial de uma parte de um jogo de futebol?</texto>
+				<respostas>
+					<resposta>30 minutos</resposta>
+					<resposta>45 minutos</resposta>
+					<resposta>60 minutos</resposta>
+					<resposta>80 minutos</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>3</id>
+				<texto>De quantos em quantos anos se realizam os Jogos Olimpicos?</texto>
+				<respostas>
+					<resposta>2 anos</resposta>
+					<resposta>3 anos</resposta>
+					<resposta>4 anos</resposta>
+					<resposta>5 anos</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>4</id>
+				<texto>Qual desporto usa as expressoes Strike e Home Run?</texto>
+				<respostas>
+					<resposta>Basquetebol</resposta>
+					<resposta>Andebol</resposta>
+					<resposta>Criquete</resposta>
+					<resposta>Beisebol</resposta>
+				</respostas>
+				<respostaCorretaIndex>3</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>5</id>
+				<texto>Que desporto se joga com uma raquete e um volante (pena)?</texto>
+				<respostas>
+					<resposta>Tenis</resposta>
+					<resposta>Badminton</resposta>
+					<resposta>Ping-Pong</resposta>
+					<resposta>Squash</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>6</id>
+				<texto>Qual o numero maximo de toques por equipa no voleibol?</texto>
+				<respostas>
+					<resposta>2 toques</resposta>
+					<resposta>3 toques</resposta>
+					<resposta>4 toques</resposta>
+					<resposta>5 toques</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>7</id>
+				<texto>Qual a cor do cartao que dita a expulsao direta no futebol?</texto>
+				<respostas>
+					<resposta>Vermelho</resposta>
+					<resposta>Amarelo</resposta>
+					<resposta>Branco</resposta>
+					<resposta>Azul</resposta>
+				</respostas>
+				<respostaCorretaIndex>0</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>8</id>
+				<texto>Quantos segundos tem uma equipa de basquete para lancar?</texto>
+				<respostas>
+					<resposta>14 segundos</resposta>
+					<resposta>24 segundos</resposta>
+					<resposta>30 segundos</resposta>
+					<resposta>8 segundos</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>9</id>
+				<texto>Qual o desporto em que os atletas competem numa piscina?</texto>
+				<respostas>
+					<resposta>Natacao</resposta>
+					<resposta>Atletismo</resposta>
+					<resposta>Ginastica</resposta>
+					<resposta>Ciclismo</resposta>
+				</respostas>
+				<respostaCorretaIndex>0</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>10</id>
+				<texto>Quantas rodas tem uma bicicleta convencional?</texto>
+				<respostas>
+					<resposta>1 roda</resposta>
+					<resposta>2 rodas</resposta>
+					<resposta>3 rodas</resposta>
+					<resposta>4 rodas</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+		</nivel>
+		<nivel numero="2">
+			<pergunta>
+				<id>11</id>
+				<texto>Quem tem mais titulos na F1 (empatado com Schumacher)?</texto>
+				<respostas>
+					<resposta>Ayrton Senna</resposta>
+					<resposta>Max Verstappen</resposta>
+					<resposta>Lewis Hamilton</resposta>
+					<resposta>Sebastian Vettel</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>12</id>
+				<texto>Qual eh o pais de origem do judo e do karate?</texto>
+				<respostas>
+					<resposta>China</resposta>
+					<resposta>Japao</resposta>
+					<resposta>Coreia do Sul</resposta>
+					<resposta>Tailandia</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>13</id>
+				<texto>No basquete, quantos pontos vale um cesto fora do semicirculo?</texto>
+				<respostas>
+					<resposta>1 ponto</resposta>
+					<resposta>2 pontos</resposta>
+					<resposta>3 pontos</resposta>
+					<resposta>4 pontos</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>14</id>
+				<texto>Qual eh a distancia aproximada de uma Maratona completa?</texto>
+				<respostas>
+					<resposta>15 km</resposta>
+					<resposta>21 km</resposta>
+					<resposta>30 km</resposta>
+					<resposta>42 km</resposta>
+				</respostas>
+				<respostaCorretaIndex>3</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>15</id>
+				<texto>Em que pais se realizou o primeiro Mundial de Futebol em 1930?</texto>
+				<respostas>
+					<resposta>Uruguai</resposta>
+					<resposta>Brasil</resposta>
+					<resposta>Italia</resposta>
+					<resposta>Franca</resposta>
+				</respostas>
+				<respostaCorretaIndex>0</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>16</id>
+				<texto>Que ciclista portugues venceu a Volta a Espanha em 1984?</texto>
+				<respostas>
+					<resposta>Joaquim Agostinho</resposta>
+					<resposta>Marco Chagas</resposta>
+					<resposta>Alves Barbosa</resposta>
+					<resposta>Vitor Gamito</resposta>
+				</respostas>
+				<respostaCorretaIndex>0</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>17</id>
+				<texto>Quantos metros tem uma piscina olimpica oficial?</texto>
+				<respostas>
+					<resposta>25 metros</resposta>
+					<resposta>50 metros</resposta>
+					<resposta>75 metros</resposta>
+					<resposta>100 metros</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>18</id>
+				<texto>Qual destas cores nao pertence aos aneis olimpicos?</texto>
+				<respostas>
+					<resposta>Preto</resposta>
+					<resposta>Castanho</resposta>
+					<resposta>Verde</resposta>
+					<resposta>Vermelho</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>19</id>
+				<texto>No andebol, quantos jogadores de cada equipa estao em campo?</texto>
+				<respostas>
+					<resposta>5 jogadores</resposta>
+					<resposta>6 jogadores</resposta>
+					<resposta>7 jogadores</resposta>
+					<resposta>11 jogadores</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>20</id>
+				<texto>Em que desporto se utiliza o termo tecnico albatroz?</texto>
+				<respostas>
+					<resposta>Golfe</resposta>
+					<resposta>Tenis</resposta>
+					<resposta>Surfe</resposta>
+					<resposta>Polo</resposta>
+				</respostas>
+				<respostaCorretaIndex>0</respostaCorretaIndex>
+			</pergunta>
+		</nivel>
+		<nivel numero="3">
+			<pergunta>
+				<id>21</id>
+				<texto>Qual o piso do famoso torneio de tenis de Roland Garros?</texto>
+				<respostas>
+					<resposta>Relva</resposta>
+					<resposta>Piso Duro</resposta>
+					<resposta>Terra Batida</resposta>
+					<resposta>Madeira</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>22</id>
+				<texto>Qual a alcunha da selecao de rugbi da Nova Zelandia?</texto>
+				<respostas>
+					<resposta>Wallabies</resposta>
+					<resposta>Springboks</resposta>
+					<resposta>Pumas</resposta>
+					<resposta>All Blacks</resposta>
+				</respostas>
+				<respostaCorretaIndex>3</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>23</id>
+				<texto>Em que modalidade se compete pela Americas Cup?</texto>
+				<respostas>
+					<resposta>Vela</resposta>
+					<resposta>Polo Aquatico</resposta>
+					<resposta>Remo</resposta>
+					<resposta>Esgrima</resposta>
+				</respostas>
+				<respostaCorretaIndex>0</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>24</id>
+				<texto>Quantos rounds tem no maximo um combate de boxe pelo titulo?</texto>
+				<respostas>
+					<resposta>10 rounds</resposta>
+					<resposta>12 rounds</resposta>
+					<resposta>15 rounds</resposta>
+					<resposta>20 rounds</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>25</id>
+				<texto>Quem detem o recorde mundial masculino do salto em altura?</texto>
+				<respostas>
+					<resposta>Javier Sotomayor</resposta>
+					<resposta>Mutaz Barshim</resposta>
+					<resposta>Sergey Bubka</resposta>
+					<resposta>Usain Bolt</resposta>
+				</respostas>
+				<respostaCorretaIndex>0</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>26</id>
+				<texto>Qual destas modalidades nao faz parte do Decatlo olimpico?</texto>
+				<respostas>
+					<resposta>Salto a vara</resposta>
+					<resposta>Lancamento dardo</resposta>
+					<resposta>Natacao</resposta>
+					<resposta>Corrida 100m</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>27</id>
+				<texto>Qual o pais com mais medalhas de ouro no futebol olimpico?</texto>
+				<respostas>
+					<resposta>Brasil</resposta>
+					<resposta>Argentina</resposta>
+					<resposta>Hungria</resposta>
+					<resposta>Alemanha</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>28</id>
+				<texto>Qual destas selecoes venceu o campeonato do Euro 1992?</texto>
+				<respostas>
+					<resposta>Dinamarca</resposta>
+					<resposta>Grecia</resposta>
+					<resposta>Portugal</resposta>
+					<resposta>Belgica</resposta>
+				</respostas>
+				<respostaCorretaIndex>0</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>29</id>
+				<texto>Em que ano se retirou oficialmente o velocista Usain Bolt?</texto>
+				<respostas>
+					<resposta>2012</resposta>
+					<resposta>2015</resposta>
+					<resposta>2017</resposta>
+					<resposta>2020</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>30</id>
+				<texto>Quantas bolas vermelhas existem no inicio do jogo de Snooker?</texto>
+				<respostas>
+					<resposta>10 bolas</resposta>
+					<resposta>15 bolas</resposta>
+					<resposta>21 bolas</resposta>
+					<resposta>25 bolas</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+		</nivel>
+	</categoria>
+	<categoria name="História">
+		<nivel numero="1">
+			<pergunta>
+				<id>31</id>
+				<texto>Quem foi o primeiro Rei de Portugal?</texto>
+				<respostas>
+					<resposta>D. Afonso Henriques</resposta>
+					<resposta>D. Dinis</resposta>
+					<resposta>D. Manuel I</resposta>
+					<resposta>D. Joao I</resposta>
+				</respostas>
+				<respostaCorretaIndex>0</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>32</id>
+				<texto>Em que ano ocorreu a Revolucao dos Cravos em Portugal?</texto>
+				<respostas>
+					<resposta>1910</resposta>
+					<resposta>1974</resposta>
+					<resposta>1945</resposta>
+					<resposta>1986</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>33</id>
+				<texto>Qual civilizacao antiga construiu as Piramides de Gize?</texto>
+				<respostas>
+					<resposta>Romana</resposta>
+					<resposta>Grega</resposta>
+					<resposta>Egipcia</resposta>
+					<resposta>Asteca</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>34</id>
+				<texto>Quem descobriu o caminho maritimo para a India em 1498?</texto>
+				<respostas>
+					<resposta>Pedro Alvares Cabral</resposta>
+					<resposta>Cristovao Colombo</resposta>
+					<resposta>Fernao de Magalhaes</resposta>
+					<resposta>Vasco da Gama</resposta>
+				</respostas>
+				<respostaCorretaIndex>3</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>35</id>
+				<texto>Quem liderou a primeira viagem de circum-navegacao da Terra?</texto>
+				<respostas>
+					<resposta>Fernao de Magalhaes</resposta>
+					<resposta>Bartolomeu Dias</resposta>
+					<resposta>Infante D. Henrique</resposta>
+					<resposta>Luis de Camoes</resposta>
+				</respostas>
+				<respostaCorretaIndex>0</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>36</id>
+				<texto>Quem foi o navegador que descobriu o Brasil em 1500?</texto>
+				<respostas>
+					<resposta>Vasco da Gama</resposta>
+					<resposta>Pedro Alvares Cabral</resposta>
+					<resposta>Bartolomeu Dias</resposta>
+					<resposta>Fernao de Magalhaes</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>37</id>
+				<texto>Em que pais europeu teve inicio a Revolucao Industrial?</texto>
+				<respostas>
+					<resposta>Franca</resposta>
+					<resposta>Alemanha</resposta>
+					<resposta>Inglaterra</resposta>
+					<resposta>Italia</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>38</id>
+				<texto>Que grande estrutura militar foi construida para proteger a China?</texto>
+				<respostas>
+					<resposta>Muralha da China</resposta>
+					<resposta>Muralha de Xian</resposta>
+					<resposta>Muralha de Pequim</resposta>
+					<resposta>Muralha de Nanquim</resposta>
+				</respostas>
+				<respostaCorretaIndex>0</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>39</id>
+				<texto>Qual foi o principal estopim para o inicio da Primeira Guerra Mundial?</texto>
+				<respostas>
+					<resposta>Invasao da Polonia</resposta>
+					<resposta>Assassinato do Arquiduque Francisco Fernando</resposta>
+					<resposta>Queda do Imperio Russo</resposta>
+					<resposta>Ataque a Pearl Harbor</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>40</id>
+				<texto>Quem foi a primeira mulher a ganhar um Premio Nobel?</texto>
+				<respostas>
+					<resposta>Marie Curie</resposta>
+					<resposta>Rosalind Franklin</resposta>
+					<resposta>Ada Lovelace</resposta>
+					<resposta>Jane Goodall</resposta>
+				</respostas>
+				<respostaCorretaIndex>0</respostaCorretaIndex>
+			</pergunta>
+		</nivel>
+		<nivel numero="2">
+			<pergunta>
+				<id>41</id>
+				<texto>Em que ano se deu a Implantacao da Republica em Portugal?</texto>
+				<respostas>
+					<resposta>1822</resposta>
+					<resposta>1910</resposta>
+					<resposta>1926</resposta>
+					<resposta>1974</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>42</id>
+				<texto>Qual tratado de 1494 dividiu o mundo entre Portugal e Castela?</texto>
+				<respostas>
+					<resposta>Tratado de Valencia</resposta>
+					<resposta>Tratado de Windsor</resposta>
+					<resposta>Tratado de Tordesilhas</resposta>
+					<resposta>Tratado de Lisboa</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>43</id>
+				<texto>Em que ano terminou a Segunda Guerra Mundial?</texto>
+				<respostas>
+					<resposta>1943</resposta>
+					<resposta>1944</resposta>
+					<resposta>1945</resposta>
+					<resposta>1946</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>44</id>
+				<texto>Qual o nome do muro que dividia Berlin em duas zonas?</texto>
+				<respostas>
+					<resposta>Muro da Vergonha</resposta>
+					<resposta>Muro de Berlim</resposta>
+					<resposta>Muro de Ferro</resposta>
+					<resposta>Muro do Leste</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>45</id>
+				<texto>Quem foi o lider da Revolucao Cubana ao lado de Che Guevara?</texto>
+				<respostas>
+					<resposta>Hugo Chavez</resposta>
+					<resposta>Salvador Allende</resposta>
+					<resposta>Fidel Castro</resposta>
+					<resposta>Daniel Ortega</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>46</id>
+				<texto>Em que cidade ocorreu o ataque atomico de 1945 que destruiu Hiroshima?</texto>
+				<respostas>
+					<resposta>Toquio</resposta>
+					<resposta>Osaka</resposta>
+					<resposta>Nagasaki</resposta>
+					<resposta>Hiroshima</resposta>
+				</respostas>
+				<respostaCorretaIndex>3</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>47</id>
+				<texto>Qual a nacionalidade de Napoleao Bonaparte?</texto>
+				<respostas>
+					<resposta>Italiana</resposta>
+					<resposta>Francesa</resposta>
+					<resposta>Espanhola</resposta>
+					<resposta>Austriaca</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>48</id>
+				<texto>Em que ano o homem pisou na Lua pela primeira vez?</texto>
+				<respostas>
+					<resposta>1961</resposta>
+					<resposta>1965</resposta>
+					<resposta>1969</resposta>
+					<resposta>1972</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>49</id>
+				<texto>Qual o nome do presidente dos EUA assassinado em Dallas em 1963?</texto>
+				<respostas>
+					<resposta>Abraham Lincoln</resposta>
+					<resposta>Franklin Roosevelt</resposta>
+					<resposta>John F. Kennedy</resposta>
+					<resposta>Richard Nixon</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>50</id>
+				<texto>Em que ano caiu o Muro de Berlim?</texto>
+				<respostas>
+					<resposta>1985</resposta>
+					<resposta>1987</resposta>
+					<resposta>1989</resposta>
+					<resposta>1991</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+		</nivel>
+		<nivel numero="3">
+			<pergunta>
+				<id>51</id>
+				<texto>Qual o tratado que encerrou a Primeira Guerra Mundial em 1919?</texto>
+				<respostas>
+					<resposta>Tratado de Paris</resposta>
+					<resposta>Tratado de Versalhes</resposta>
+					<resposta>Tratado de Utrecht</resposta>
+					<resposta>Tratado de Viena</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>52</id>
+				<texto>Qual o maior campo de concentracao nazi da Segunda Guerra Mundial?</texto>
+				<respostas>
+					<resposta>Dachau</resposta>
+					<resposta>Treblinka</resposta>
+					<resposta>Auschwitz</resposta>
+					<resposta>Bergen-Belsen</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>53</id>
+				<texto>Quem foi o primeiro russo a viajar para o espaco em 1961?</texto>
+				<respostas>
+					<resposta>Valentina Tereshkova</resposta>
+					<resposta>Alexei Leonov</resposta>
+					<resposta>Yuri Gagarin</resposta>
+					<resposta>Laika</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>54</id>
+				<texto>Em que seculo ocorreu a Revolucao Francesa?</texto>
+				<respostas>
+					<resposta>Seculo XVI</resposta>
+					<resposta>Seculo XVII</resposta>
+					<resposta>Seculo XVIII</resposta>
+					<resposta>Seculo XIX</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>55</id>
+				<texto>Quem foi o lider sul-africano que combateu o Apartheid e ganhou o Nobel da Paz?</texto>
+				<respostas>
+					<resposta>Desmond Tutu</resposta>
+					<resposta>Nelson Mandela</resposta>
+					<resposta>Oliver Tambo</resposta>
+					<resposta>Steve Biko</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>56</id>
+				<texto>Qual o nome da operacao de desembarque dos Aliados na Normandia em 1944?</texto>
+				<respostas>
+					<resposta>Operacao Barbarossa</resposta>
+					<resposta>Operacao Market Garden</resposta>
+					<resposta>Operacao Tocha</resposta>
+					<resposta>Operacao Overlord</resposta>
+				</respostas>
+				<respostaCorretaIndex>3</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>57</id>
+				<texto>Qual o imperio que foi governado por Gengis Khan no seculo XIII?</texto>
+				<respostas>
+					<resposta>Imperio Otomano</resposta>
+					<resposta>Imperio Mongol</resposta>
+					<resposta>Imperio Chines</resposta>
+					<resposta>Imperio Persa</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>58</id>
+				<texto>Em que ano foi assassinado Martin Luther King?</texto>
+				<respostas>
+					<resposta>1963</resposta>
+					<resposta>1965</resposta>
+					<resposta>1968</resposta>
+					<resposta>1972</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>59</id>
+				<texto>Qual o nome da primeira constituicao portuguesa, aprovada em 1822?</texto>
+				<respostas>
+					<resposta>Carta Constitucional</resposta>
+					<resposta>Lei Fundamental</resposta>
+					<resposta>Constituicao Liberal</resposta>
+					<resposta>Constituicao de 1822</resposta>
+				</respostas>
+				<respostaCorretaIndex>3</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>60</id>
+				<texto>Qual o pais onde se localizava o antigo Imperio Azteca?</texto>
+				<respostas>
+					<resposta>Peru</resposta>
+					<resposta>Colombia</resposta>
+					<resposta>Mexico</resposta>
+					<resposta>Guatemala</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+		</nivel>
+	</categoria>
+	<categoria name="Cinema">
+		<nivel numero="1">
+			<pergunta>
+				<id>61</id>
+				<texto>Qual foi o primeiro filme da Disney?</texto>
+				<respostas>
+					<resposta>Cinderela</resposta>
+					<resposta>Bambi</resposta>
+					<resposta>Branca de Neve e os Sete Anoes</resposta>
+					<resposta>Pinoquio</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>62</id>
+				<texto>Qual foi a primeira longa-metragem da Pixar?</texto>
+				<respostas>
+					<resposta>Procurando Nemo</resposta>
+					<resposta>Toy Story</resposta>
+					<resposta>Monstros e Companhia</resposta>
+					<resposta>A Bug's Life</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>63</id>
+				<texto>Qual o nome do cafe na serie Friends?</texto>
+				<respostas>
+					<resposta>Central Park</resposta>
+					<resposta>Coffee House</resposta>
+					<resposta>The Brew</resposta>
+					<resposta>Central Perk</resposta>
+				</respostas>
+				<respostaCorretaIndex>3</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>64</id>
+				<texto>Qual personagem diz "Eu sou o teu pai" em Star Wars?</texto>
+				<respostas>
+					<resposta>Yoda</resposta>
+					<resposta>Darth Vader</resposta>
+					<resposta>Obi-Wan Kenobi</resposta>
+					<resposta>Palpatine</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>65</id>
+				<texto>Em que ano foi fundada a Netflix?</texto>
+				<respostas>
+					<resposta>1997</resposta>
+					<resposta>2001</resposta>
+					<resposta>2009</resposta>
+					<resposta>2015</resposta>
+				</respostas>
+				<respostaCorretaIndex>0</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>66</id>
+				<texto>Qual o filme de animacao com a musica "Let It Go"?</texto>
+				<respostas>
+					<resposta>Moana</resposta>
+					<resposta>Brave</resposta>
+					<resposta>Frozen</resposta>
+					<resposta>Encanto</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>67</id>
+				<texto>Qual ator interpretou o personagem Jack em Titanic?</texto>
+				<respostas>
+					<resposta>Brad Pitt</resposta>
+					<resposta>Tom Hanks</resposta>
+					<resposta>Leonardo DiCaprio</resposta>
+					<resposta>Matt Damon</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>68</id>
+				<texto>Qual o super-heroi que vive em Gotham City?</texto>
+				<respostas>
+					<resposta>Superman</resposta>
+					<resposta>Batman</resposta>
+					<resposta>Flash</resposta>
+					<resposta>Aquaman</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>69</id>
+				<texto>Qual a serie mais vista da Netflix em 2019?</texto>
+				<respostas>
+					<resposta>La Casa de Papel</resposta>
+					<resposta>Dark</resposta>
+					<resposta>The Witcher</resposta>
+					<resposta>Stranger Things</resposta>
+				</respostas>
+				<respostaCorretaIndex>3</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>70</id>
+				<texto>Em que filme aparece o personagem Forrest Gump?</texto>
+				<respostas>
+					<resposta>Philadelphia</resposta>
+					<resposta>Cast Away</resposta>
+					<resposta>Forrest Gump</resposta>
+					<resposta>The Green Mile</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+		</nivel>
+		<nivel numero="2">
+			<pergunta>
+				<id>71</id>
+				<texto>Quem realizou o filme "Jurassic Park" em 1993?</texto>
+				<respostas>
+					<resposta>James Cameron</resposta>
+					<resposta>Christopher Nolan</resposta>
+					<resposta>Steven Spielberg</resposta>
+					<resposta>George Lucas</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>72</id>
+				<texto>Qual filme ganhou o Oscar de Melhor Filme em 1998?</texto>
+				<respostas>
+					<resposta>Braveheart</resposta>
+					<resposta>Titanic</resposta>
+					<resposta>Gladiador</resposta>
+					<resposta>Forrest Gump</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>73</id>
+				<texto>Em que pais se passa a historia do filme "Amelie" de 2001?</texto>
+				<respostas>
+					<resposta>Italia</resposta>
+					<resposta>Belgica</resposta>
+					<resposta>Franca</resposta>
+					<resposta>Espanha</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>74</id>
+				<texto>Qual atriz interpreta Hermione Granger na saga Harry Potter?</texto>
+				<respostas>
+					<resposta>Keira Knightley</resposta>
+					<resposta>Emma Stone</resposta>
+					<resposta>Natalie Portman</resposta>
+					<resposta>Emma Watson</resposta>
+				</respostas>
+				<respostaCorretaIndex>3</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>75</id>
+				<texto>Qual o filme de 1994 de Quentin Tarantino com John Travolta?</texto>
+				<respostas>
+					<resposta>Reservoir Dogs</resposta>
+					<resposta>Kill Bill</resposta>
+					<resposta>Jackie Brown</resposta>
+					<resposta>Pulp Fiction</resposta>
+				</respostas>
+				<respostaCorretaIndex>3</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>76</id>
+				<texto>Que filme de animacao tem os personagens Timon e Pumba?</texto>
+				<respostas>
+					<resposta>Tarzan</resposta>
+					<resposta>A Bela e o Monstro</resposta>
+					<resposta>O Rei Leao</resposta>
+					<resposta>Aladdin</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>77</id>
+				<texto>Qual ator ganhou o Oscar por "O Discurso do Rei" em 2011?</texto>
+				<respostas>
+					<resposta>Geoffrey Rush</resposta>
+					<resposta>Anthony Hopkins</resposta>
+					<resposta>Daniel Day-Lewis</resposta>
+					<resposta>Colin Firth</resposta>
+				</respostas>
+				<respostaCorretaIndex>3</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>78</id>
+				<texto>Qual o pais de origem do realizador Alfred Hitchcock?</texto>
+				<respostas>
+					<resposta>Estados Unidos</resposta>
+					<resposta>Franca</resposta>
+					<resposta>Inglaterra</resposta>
+					<resposta>Alemanha</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>79</id>
+				<texto>Qual o nome do tubarao no filme "Procurando Nemo"?</texto>
+				<respostas>
+					<resposta>Jaws</resposta>
+					<resposta>Bruce</resposta>
+					<resposta>Anchor</resposta>
+					<resposta>Crush</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>80</id>
+				<texto>Em que filme aparece a frase "Eu vejo pessoas mortas"?</texto>
+				<respostas>
+					<resposta>O Exorcista</resposta>
+					<resposta>Poltergeist</resposta>
+					<resposta>Shining</resposta>
+					<resposta>O Sexto Sentido</resposta>
+				</respostas>
+				<respostaCorretaIndex>3</respostaCorretaIndex>
+			</pergunta>
+		</nivel>
+		<nivel numero="3">
+			<pergunta>
+				<id>81</id>
+				<texto>Qual filme de Francis Ford Coppola ganhou o Oscar de Melhor Filme em 1973?</texto>
+				<respostas>
+					<resposta>Apocalypse Now</resposta>
+					<resposta>The Conversation</resposta>
+					<resposta>O Padrinho</resposta>
+					<resposta>O Padrinho Parte II</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>82</id>
+				<texto>Qual atriz interpretou Clarice Starling em "O Silencio dos Inocentes"?</texto>
+				<respostas>
+					<resposta>Meryl Streep</resposta>
+					<resposta>Sigourney Weaver</resposta>
+					<resposta>Jodie Foster</resposta>
+					<resposta>Susan Sarandon</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>83</id>
+				<texto>Em que ano foi lancado o primeiro filme da saga "Matrix"?</texto>
+				<respostas>
+					<resposta>1996</resposta>
+					<resposta>1997</resposta>
+					<resposta>1999</resposta>
+					<resposta>2001</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>84</id>
+				<texto>Qual o realizador da trilogia "O Senhor dos Aneis"?</texto>
+				<respostas>
+					<resposta>Ridley Scott</resposta>
+					<resposta>James Cameron</resposta>
+					<resposta>Christopher Nolan</resposta>
+					<resposta>Peter Jackson</resposta>
+				</respostas>
+				<respostaCorretaIndex>3</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>85</id>
+				<texto>Qual filme de Stanley Kubrick se passa numa nave espacial?</texto>
+				<respostas>
+					<resposta>Laranja Mecanica</resposta>
+					<resposta>2001 Odisseia no Espaco</resposta>
+					<resposta>Full Metal Jacket</resposta>
+					<resposta>Shining</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>86</id>
+				<texto>Qual ator interpretou o Coringa em "Batman: O Cavaleiro das Trevas"?</texto>
+				<respostas>
+					<resposta>Jack Nicholson</resposta>
+					<resposta>Jared Leto</resposta>
+					<resposta>Heath Ledger</resposta>
+					<resposta>Joaquin Phoenix</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>87</id>
+				<texto>Em que filme de 1993 se retrata a historia do empresario Oskar Schindler?</texto>
+				<respostas>
+					<resposta>A Vida e Bela</resposta>
+					<resposta>O Pianista</resposta>
+					<resposta>O Imperio do Sol</resposta>
+					<resposta>A Lista de Schindler</resposta>
+				</respostas>
+				<respostaCorretaIndex>3</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>88</id>
+				<texto>Qual realizador criou os filmes "Mulholland Drive" e "Eraserhead"?</texto>
+				<respostas>
+					<resposta>Tim Burton</resposta>
+					<resposta>David Fincher</resposta>
+					<resposta>David Lynch</resposta>
+					<resposta>Darren Aronofsky</resposta>
+				</respostas>
+				<respostaCorretaIndex>2</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>89</id>
+				<texto>Qual o primeiro filme a arrecadar mais de 1 biliao de dolares nas bilheteiras?</texto>
+				<respostas>
+					<resposta>E.T. o Extraterrestre</resposta>
+					<resposta>Jurassic Park</resposta>
+					<resposta>Star Wars</resposta>
+					<resposta>Titanic</resposta>
+				</respostas>
+				<respostaCorretaIndex>1</respostaCorretaIndex>
+			</pergunta>
+			<pergunta>
+				<id>90</id>
+				<texto>Qual realizador assinou "Schindler's List", "Jaws" e "Indiana Jones"?</texto>
+				<respostas>
+					<resposta>George Lucas</resposta>
+					<resposta>Brian De Palma</resposta>
+					<resposta>Robert Zemeckis</resposta>
+					<resposta>Steven Spielberg</resposta>
+				</respostas>
+				<respostaCorretaIndex>3</respostaCorretaIndex>
+			</pergunta>
+		</nivel>
+	</categoria>
+</perguntas>

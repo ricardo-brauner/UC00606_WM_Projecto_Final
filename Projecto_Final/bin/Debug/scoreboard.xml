@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Scoreboard>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>1500</pontos>
+    <data>21/05/2026 12:31</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>0</pontos>
+    <data>21/05/2026 12:31</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>800</pontos>
+    <data>21/05/2026 12:34</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>1500</pontos>
+    <data>21/05/2026 12:38</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>1500</pontos>
+    <data>21/05/2026 12:40</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>1500</pontos>
+    <data>21/05/2026 12:41</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>1500</pontos>
+    <data>21/05/2026 12:42</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>2000</pontos>
+    <data>21/05/2026 13:38</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>500</pontos>
+    <data>21/05/2026 13:39</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>1800</pontos>
+    <data>21/05/2026 13:45</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>100</pontos>
+    <data>21/05/2026 14:19</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>700</pontos>
+    <data>21/05/2026 14:42</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>500</pontos>
+    <data>21/05/2026 14:46</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>100</pontos>
+    <data>21/05/2026 14:47</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>0</pontos>
+    <data>21/05/2026 14:47</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>0</pontos>
+    <data>22/05/2026 12:17</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>900</pontos>
+    <data>22/05/2026 17:28</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>0</pontos>
+    <data>22/05/2026 17:28</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>0</pontos>
+    <data>22/05/2026 17:28</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>0</pontos>
+    <data>22/05/2026 17:28</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>1900</pontos>
+    <data>22/05/2026 19:28</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>2000</pontos>
+    <data>22/05/2026 19:31</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>1900</pontos>
+    <data>22/05/2026 19:34</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>2000</pontos>
+    <data>22/05/2026 19:36</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>0</pontos>
+    <data>22/05/2026 20:00</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>800</pontos>
+    <data>22/05/2026 20:01</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>0</pontos>
+    <data>22/05/2026 22:01</data>
+  </jogador>
+  <jogador>
+    <nome>Jogador</nome>
+    <pontos>0</pontos>
+    <data>22/05/2026 22:24</data>
+  </jogador>
+</Scoreboard>
